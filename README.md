@@ -1,220 +1,224 @@
 # 🏡 House Price Prediction
 
-### Machine Learning | Real Estate Analytics | Predictive Modeling
+<p align="center">
+  <img src="assets/house_animation.gif" width="100%" alt="Animated House Price Prediction Banner">
+</p>
 
-A machine learning project that analyzes housing data, identifies important property characteristics, and predicts house prices using regression algorithms.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=20C997&center=true&vCenter=true&width=700&lines=Predict+House+Prices+with+Machine+Learning;Explore+Housing+Data;Train+Regression+Models;Turn+Data+into+Smart+Predictions" alt="Animated Project Description">
+</p>
+
+<p align="center">
+  An End-to-End Machine Learning Project for House Price Prediction
+</p>
+
+<p align="center">
+  <a href="https://house-price-prediction-saraalnairat.streamlit.app/">
+    <img src="https://img.shields.io/badge/🏠_LIVE_DEMO-Launch_Application-20C997?style=for-the-badge" alt="Live Demo">
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/Machine_Learning-Regression-orange?style=for-the-badge" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?style=for-the-badge&logo=streamlit" alt="Streamlit">
+</p>
 
 ---
 
-## 📌 Project Overview
+## 🌟 Project Overview
 
-House prices are influenced by several factors, including property size, number of bedrooms and bathrooms, number of floors, parking availability, and additional facilities.
+House Price Prediction is an end-to-end Machine Learning project that predicts house prices based on different property characteristics.
 
-**House Price Prediction** is a data science and machine learning project designed to estimate property prices based on housing characteristics.
+The project combines data analysis, visualization, preprocessing, regression algorithms, and model evaluation to build a practical prediction system.
 
-The project follows an end-to-end machine learning workflow, starting with data exploration and preprocessing, followed by model development, performance evaluation, and deployment through an interactive Streamlit application.
+An interactive Streamlit application allows users to enter property details and receive an estimated house price.
+
+## 🌐 Live Application
+
+<p align="center">
+  <a href="https://house-price-prediction-saraalnairat.streamlit.app/">
+    <img src="assets/streamlit_app.png" width="90%" alt="Live House Price Prediction Application">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://house-price-prediction-saraalnairat.streamlit.app/">
+    <img src="https://img.shields.io/badge/OPEN_APPLICATION-Click_Here-FF4B4B?style=for-the-badge&logo=streamlit" alt="Open Application">
+  </a>
+</p>
+
+---
 
 ## 🎯 Project Objectives
 
-- Analyze and understand housing market data.
-- Perform data cleaning and preprocessing.
-- Explore relationships between property features and prices.
-- Apply categorical feature encoding.
-- Develop and compare regression models.
-- Evaluate model performance using standard regression metrics.
-- Identify influential features affecting predictions.
-- Build an interactive house price prediction application.
+- Analyze housing data and discover meaningful patterns.
+- Understand the relationship between house features and prices.
+- Apply data preprocessing and feature encoding.
+- Train and compare multiple regression models.
+- Evaluate prediction performance.
+- Deploy an interactive Machine Learning application.
 
-## 🏠 Application Preview
+## 📊 Dataset Description
 
-\<p align="center">
-&#x20; \<img src="assets/streamlit_app.png" width="90%" alt="House Price Prediction Streamlit Application">
-\</p>
+The dataset contains **545 records and 13 columns** describing different housing characteristics.
 
-The application allows users to enter property characteristics and receive an estimated house price through an interactive interface.
+| Feature | Description |
+|---|---|
+| price | House selling price |
+| area | Total house area |
+| bedrooms | Number of bedrooms |
+| bathrooms | Number of bathrooms |
+| stories | Number of floors |
+| mainroad | Main road accessibility |
+| guestroom | Guest room availability |
+| basement | Basement availability |
+| hotwaterheating | Hot water heating availability |
+| airconditioning | Air conditioning availability |
+| parking | Number of parking spaces |
+| prefarea | Preferred area |
+| furnishingstatus | Furnishing condition |
 
-### Application Features
+### Dataset Statistics
 
-- Enter property area.
-- Select the number of bedrooms and bathrooms.
-- Specify the number of stories.
-- Select parking availability.
-- Choose property facilities and amenities.
-- Specify furnishing status.
-- Generate an estimated house price.
-
-## 📊 Dataset
-
-The project uses a housing dataset containing **545 records and 13 columns**.
-
-### Dataset Features
-
-| Feature          | Description                           |
-| ---------------- | ------------------------------------- |
-| price            | House selling price (target variable) |
-| area             | Property area                         |
-| bedrooms         | Number of bedrooms                    |
-| bathrooms        | Number of bathrooms                   |
-| stories          | Number of floors                      |
-| mainroad         | Main road accessibility               |
-| guestroom        | Guest room availability               |
-| basement         | Basement availability                 |
-| hotwaterheating  | Hot water heating availability        |
-| airconditioning  | Air conditioning availability         |
-| parking          | Number of parking spaces              |
-| prefarea         | Preferred area indicator              |
-| furnishingstatus | Furnishing condition                  |
-
-### Dataset Summary
-
-- Total Records: 545
-- Total Columns: 13
+- Records: 545
+- Features: 13
 - Missing Values: 0
 - Duplicate Records: 0
-- Target Variable: `price`
 
-## 🔍 Exploratory Data Analysis (EDA)
+---
 
-Exploratory Data Analysis was conducted to understand the dataset, investigate feature relationships, and identify patterns that may influence house prices.
+## 🔍 Exploratory Data Analysis
 
-### 1. House Area vs. Price
+### 1. Area vs. House Price
 
-This visualization explores the relationship between property size and selling price.
+<p align="center">
+  <img src="assets/area_vs_price.png" width="85%" alt="Area vs House Price Visualization">
+</p>
 
-\<p align="center">
-&#x20; \<img src="assets/area_vs_price.png" width="85%" alt="House Area vs Price">
-\</p>
+This scatter plot explores the relationship between house area and selling price.
 
 ### 2. House Price Distribution
 
-A distribution analysis used to understand how house prices are spread across the dataset.
+<p align="center">
+  <img src="assets/price_distribution.png" width="85%" alt="House Price Distribution">
+</p>
 
-\<p align="center">
-&#x20; \<img src="assets/price_distribution.png" width="85%" alt="House Price Distribution">
-\</p>
+This visualization shows how house prices are distributed across the dataset.
 
-### 3. Feature Correlation Analysis
+### 3. Correlation Heatmap
 
-A correlation heatmap used to examine relationships between numerical housing features.
+<p align="center">
+  <img src="assets/correlation_heatmap.png" width="85%" alt="Housing Features Correlation Heatmap">
+</p>
 
-\<p align="center">
-&#x20; \<img src="assets/correlation_heatmap.png" width="85%" alt="Feature Correlation Heatmap">
-\</p>
+The heatmap illustrates correlations between numerical features and helps identify relationships with house prices.
 
-## ⚙️ Machine Learning Workflow
+---
 
-The project follows these main stages:
+## ⚙️ Data Preprocessing
 
-1. Dataset loading and exploration.
-2. Data cleaning and preprocessing.
-3. Exploratory Data Analysis.
-4. Categorical feature encoding.
-5. Training and testing data split.
-6. Regression model training.
-7. Model performance evaluation.
-8. Best model selection and saving.
-9. Streamlit application development.
+The following preprocessing steps were applied:
 
-## 🤖 Model Development
+1. Dataset inspection.
+2. Missing values and duplicate checks.
+3. Separation of features and target variable.
+4. One-Hot Encoding for categorical variables.
+5. Train-test splitting.
 
-Four regression algorithms were implemented and compared:
+**Training Set:** 80%
 
-| Model                       | Description                                                      |
-| --------------------------- | ---------------------------------------------------------------- |
-| Linear Regression           | Models linear relationships between features and prices.         |
-| Decision Tree Regressor     | Learns decision rules from housing features.                     |
-| Random Forest Regressor     | Combines multiple decision trees for prediction.                 |
-| Gradient Boosting Regressor | Builds sequential tree-based models to reduce prediction errors. |
+**Testing Set:** 20%
 
-### Data Preprocessing
+**Random State:** 42
 
-The preprocessing workflow includes:
+## 🤖 Machine Learning Models
 
-- Separating input features and target variable.
-- Applying One-Hot Encoding to categorical features.
-- Splitting the dataset into training and testing sets.
-- Using an 80/20 train-test split.
-- Setting `random_state=42` for reproducibility.
+Four regression algorithms were implemented:
 
-## 📈 Model Evaluation & Results
+- Linear Regression
+- Decision Tree Regressor
+- Random Forest Regressor
+- Gradient Boosting Regressor
 
-The models were evaluated using three regression metrics:
+## 📈 Model Evaluation
 
-- **MAE (Mean Absolute Error):** Measures the average absolute prediction error.
-- **RMSE (Root Mean Squared Error):** Measures prediction error while giving greater weight to larger errors.
-- **R² Score:** Measures how much variation in the target variable is explained by the model.
+The models were evaluated using:
 
-### Model Comparison
+- MAE – Mean Absolute Error
+- RMSE – Root Mean Squared Error
+- R² Score – Coefficient of Determination
 
-| Model             |          MAE |         RMSE |     R² |
-| ----------------- | -----------: | -----------: | -----: |
-| Linear Regression |   970,043.40 | 1,324,506.96 | 0.6529 |
-| Decision Tree     | 1,230,810.49 | 1,643,522.79 | 0.4656 |
-| Random Forest     | 1,021,546.04 | 1,400,565.97 | 0.6119 |
-| Gradient Boosting |   973,405.83 | 1,328,783.17 | 0.6507 |
+### Performance Comparison
 
-### 🏆 Best Performing Model
+| Model | MAE | RMSE | R² Score |
+|---|---:|---:|---:|
+| Linear Regression | 970,043.40 | 1,324,506.96 | **0.6529** |
+| Decision Tree | 1,230,810.49 | 1,643,522.79 | 0.4656 |
+| Random Forest | 1,021,546.04 | 1,400,565.97 | 0.6119 |
+| Gradient Boosting | 973,405.83 | 1,328,783.17 | 0.6507 |
 
-**Linear Regression** achieved the best overall results among the evaluated models.
+### 🏆 Best Model
 
-- MAE: 970,043.40
-- RMSE: 1,324,506.96
-- R² Score: 0.6529
+**Linear Regression** achieved the best overall performance, with an R² score of **65.29%**.
 
-The model explains approximately **65.29% of the variation** in house prices on the test set.
+It was selected for the final prediction application.
 
-## 🔑 Feature Importance
+---
 
-Random Forest feature importance was used to examine which property characteristics contributed most to the model's predictions.
+## 📊 Feature Importance
 
-\<p align="center">
-&#x20; \<img src="assets/feature_importance.png" width="85%" alt="House Price Prediction Feature Importance">
-\</p>
+Random Forest feature importance was used to understand which housing characteristics contribute most to predictions.
 
-### Top Influential Features
+<p align="center">
+  <img src="assets/feature_importance.png" width="85%" alt="Random Forest Feature Importance Chart">
+</p>
 
-| Feature          | Importance |
-| ---------------- | ---------: |
-| Area             |     46.84% |
-| Bathrooms        |     15.15% |
-| Air Conditioning |      6.27% |
-| Parking          |      5.75% |
-| Stories          |      5.71% |
+### Top Features
 
-**Key Insight:** Property area was the most influential feature in the Random Forest model, followed by the number of bathrooms.
+| Feature | Importance |
+|---|---:|
+| Area | 46.84% |
+| Bathrooms | 15.15% |
+| Air Conditioning | 6.27% |
+| Parking | 5.75% |
+| Stories | 5.71% |
 
-*Feature importance represents model reliance on input variables and does not establish causal relationships.*
+House area is the most influential feature among the listed features.
 
-## 🖥️ Interactive Prediction Application
+---
 
-The project includes a web-based prediction application developed using **Streamlit**.
+## 🖥️ Streamlit Application
 
-Users can enter property information through an interactive interface and obtain an estimated house price using the trained Linear Regression model.
+The application provides an interactive interface for house price prediction.
 
-### How to Use the Application
+### Main Features
 
-1. Enter the property area.
-2. Select the number of bedrooms and bathrooms.
-3. Specify the number of stories and parking spaces.
-4. Select the available property facilities.
-5. Choose the furnishing status.
-6. Click the prediction button.
-7. View the estimated house price.
+- Interactive property inputs.
+- House price estimation.
+- Integration with the trained Machine Learning model.
+- User-friendly interface.
+- Real-time prediction based on entered property details.
 
-## 🛠️ Technologies & Tools
+<p align="center">
+  <img src="assets/streamlit_app.png" width="90%" alt="Streamlit Application Screenshot">
+</p>
 
-| Technology       | Purpose                               |
-| ---------------- | ------------------------------------- |
-| Python           | Core programming language             |
-| Pandas           | Data manipulation and analysis        |
-| NumPy            | Numerical computing                   |
-| Matplotlib       | Data visualization                    |
-| Seaborn          | Statistical visualization             |
-| Scikit-learn     | Machine learning and model evaluation |
-| Joblib           | Model serialization                   |
-| Streamlit        | Interactive web application           |
-| Jupyter Notebook | Data analysis and experimentation     |
-| Git & GitHub     | Version control and project hosting   |
+---
+
+## 🛠️ Technologies Used
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,sklearn" alt="Python and Machine Learning">
+</p>
+
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Pandas | Data manipulation |
+| NumPy | Numerical computing |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine Learning |
+| Streamlit | Web application |
+| Pickle | Model serialization |
 
 ## 📁 Project Structure
 
@@ -222,6 +226,7 @@ Users can enter property information through an interactive interface and obtain
 house-price-prediction/
 │
 ├── assets/
+│   ├── house_animation.gif
 │   ├── streamlit_app.png
 │   ├── area_vs_price.png
 │   ├── price_distribution.png
@@ -230,76 +235,70 @@ house-price-prediction/
 │
 ├── Housing.csv
 ├── app.py
-├── house_background.jpg
 ├── house_price_analysis.ipynb.ipynb
 ├── house_price_model.pkl
 ├── feature_names.pkl
+├── house_background.jpg
 ├── requirements.txt
 └── README.md
 ```
 
-## 🚀 Getting Started
+## 🚀 Installation and Usage
 
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/saraalnairat22-dev/house-price-prediction.git
+```
 
+### 2. Navigate to the Project Directory
+
+```bash
 cd house-price-prediction
 ```
 
-### 2. Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-For notebook analysis, install the additional packages if needed:
-
-```bash
-pip install seaborn jupyter
-```
-
-### 3. Run the Application
+### 4. Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-### 4. Open the Jupyter Notebook
+---
 
-```bash
-jupyter notebook
-```
+## 🔗 Project Links
 
-Open `house_price_analysis.ipynb.ipynb` to explore the data analysis and model development process.
+- 🌐 **Live Application:** [House Price Prediction](https://house-price-prediction-saraalnairat.streamlit.app/)
+- 💻 **GitHub Repository:** [House Price Prediction](https://github.com/saraalnairat22-dev/house-price-prediction)
+- 👩‍💻 **GitHub Profile:** [Sara Alnairat](https://github.com/saraalnairat22-dev)
+- 🔗 **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/sara-al-nairat-4336aa297/)
 
-## 🔮 Future Improvements
-
-- Experiment with advanced regression algorithms.
-- Apply hyperparameter optimization.
-- Improve predictive performance through feature engineering.
-- Use cross-validation for more reliable evaluation.
-- Apply Explainable AI techniques.
-- Add interactive visualizations to the application.
-- Deploy the application online.
-
-## ⚠️ Limitations
-
-- Model predictions depend on the quality and coverage of the available dataset.
-- The dataset contains 545 records, limiting the diversity of housing examples.
-- Exact geographic location and current market conditions are not included.
-- Predictions are estimates and should not be considered professional property valuations.
+---
 
 ## 👩‍💻 Author
 
 **Sara Alnairat**
-Artificial Intelligence Student
-Interested in Machine Learning, Artificial Intelligence, and Robotics.
 
-- GitHub: [https://github.com/saraalnairat22-dev](https://github.com/saraalnairat22-dev)
-- LinkedIn: [https://www.linkedin.com/in/sara-alnairat-4336aa297/](https://www.linkedin.com/in/sara-alnairat-4336aa297/)
+Artificial Intelligence Student | Machine Learning & Robotics Enthusiast
 
----
+<p align="center">
+  <a href="https://github.com/saraalnairat22-dev">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/sara-al-nairat-4336aa297/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+</p>
 
-\<p align="center">   \<b>Turning Housing Data into Intelligent Predictions.\</b>   \<br>   ⭐ If you find this project interesting, consider giving it a star! \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=20C997&center=true&vCenter=true&width=500&lines=Turning+Data+Into+Predictions;Building+Smart+Machine+Learning+Solutions;Thanks+for+Visiting!" alt="Animated Footer">
+</p>
+
+<p align="center">
+  **Built with Python, Machine Learning, and Streamlit.**
+</p>
