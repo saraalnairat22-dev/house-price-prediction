@@ -1,0 +1,51 @@
+
+import os
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Create assets folder
+os.makedirs("assets", exist_ok=True)
+
+# Load dataset
+df = pd.read_csv("Housing.csv")
+
+sns.set_theme(style="whitegrid")
+
+# 1. House Area vs Price
+plt.figure(figsize=(9, 5))
+sns.scatterplot(data=df, x="area", y="price", alpha=0.7)
+plt.title("House Area vs. Price")
+plt.xlabel("Area")
+plt.ylabel("Price")
+plt.tight_layout()
+plt.savefig("assets/area_vs_price.png", dpi=300, bbox_inches="tight")
+plt.close()
+
+# 2. House Price Distribution
+plt.figure(figsize=(9, 5))
+sns.histplot(df["price"], bins=30, kde=True)
+plt.title("House Price Distribution")
+plt.xlabel("Price")
+plt.ylabel("Number of Houses")
+plt.tight_layout()
+plt.savefig("assets/price_distribution.png", dpi=300, bbox_inches="tight")
+plt.close()
+
+# 3. Correlation Heatmap
+numeric_df = df.select_dtypes(include="number")
+
+plt.figure(figsize=(9, 6))
+sns.heatmap(
+    numeric_df.corr(),
+    annot=True,
+    cmap="coolwarm",
+    fmt=".2f"
+)
+plt.title("Feature Correlation Heatmap")
+plt.tight_layout()
+plt.savefig("assets/correlation_heatmap.png", dpi=300, bbox_inches="tight")
+plt.close()
+
+print("Images generated successfully:")
+print(os.listdir("assets"))
